@@ -381,7 +381,7 @@ async def get_analytics_summary(
         spread_mean=spread_result.spread_mean,
         spread_std=spread_result.spread_std,
         hedge_ratio=hedge_result.beta,
-        hedge_method=hedge_result.method.value,
+        hedge_method=hedge_result.method,
         r_squared=hedge_result.r_squared,
         is_stationary=adf_result.is_stationary,
         adf_pvalue=adf_result.p_value,
